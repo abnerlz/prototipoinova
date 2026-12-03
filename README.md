@@ -14,9 +14,7 @@ Este repositório corresponde à branch criada para preservar o **protótipo ori
 
 - **Solução:** ProTerra
 - **Sistema:** GeoAlerta RMR
-- **Protótipo original:** hospedado no v0
-- **Site da versão anterior:** Acessar protótipo no Lovable
-- **Projeto no Lovable:** Acessar editor
+- **Protótipo original:** hospedado no vercel
 
 ## Funcionalidades
 
